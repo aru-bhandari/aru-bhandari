@@ -1,4 +1,4 @@
-<img width="100%" alt="Arun Bhandari — Data analytics, machine learning and AI" src="./banner.svg">
+<img width="100%" alt="Arun Bhandari — Machine learning and AI" src="./banner.svg">
 
 ## 👋 About me
 
