@@ -1,8 +1,12 @@
 <img width="100%" src="./banner.gif" alt="Arun Bhandari">
 
-## 👋 About me
+## 👨‍💻 About Me
 
-I’m Arun. I can help you clean messy data, spot trends, and build dashboards that show how your business is doing. I also use machine learning to predict which customers are likely to leave.
+I work with data, build machine learning models and develop AI-powered applications. Whether it's uncovering hidden patterns, predicting outcomes or automating complex workflows with AI agents, I enjoy turning real-world problems into working solutions.
+
+Currently exploring **Generative AI, RAG, Multi-Agent Systems, MLOps and AI Security.**
+
+---
 
 ## 🎯 Core skills
 
