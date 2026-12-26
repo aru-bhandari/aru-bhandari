@@ -1,0 +1,301 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1000" height="265" viewBox="0 0 1000 265" role="img" aria-labelledby="title desc">
+<title id="title">Arun Bhandari</title><desc id="desc">Data Analytics, Machine Learning, Deep Learning, Generative AI, AI Agents, AI Engineering</desc>
+<defs>
+<style>
+@keyframes drift{from{transform:translateY(-9px);opacity:.2}to{transform:translateY(10px);opacity:.95}}
+@keyframes f0{0%{opacity:0}0.000000%{opacity:1}0.354167%,100%{opacity:0}}
+@keyframes f1{0%{opacity:0}0.354167%{opacity:1}0.708333%,100%{opacity:0}}
+@keyframes f2{0%{opacity:0}0.708333%{opacity:1}1.062500%,100%{opacity:0}}
+@keyframes f3{0%{opacity:0}1.062500%{opacity:1}1.770833%,100%{opacity:0}}
+@keyframes f4{0%{opacity:0}1.770833%{opacity:1}2.125000%,100%{opacity:0}}
+@keyframes f5{0%{opacity:0}2.125000%{opacity:1}2.479167%,100%{opacity:0}}
+@keyframes f6{0%{opacity:0}2.479167%{opacity:1}2.833333%,100%{opacity:0}}
+@keyframes f7{0%{opacity:0}2.833333%{opacity:1}3.187500%,100%{opacity:0}}
+@keyframes f8{0%{opacity:0}3.187500%{opacity:1}3.541667%,100%{opacity:0}}
+@keyframes f9{0%{opacity:0}3.541667%{opacity:1}3.895833%,100%{opacity:0}}
+@keyframes f10{0%{opacity:0}3.895833%{opacity:1}4.250000%,100%{opacity:0}}
+@keyframes f11{0%{opacity:0}4.250000%{opacity:1}4.604167%,100%{opacity:0}}
+@keyframes f12{0%{opacity:0}4.604167%{opacity:1}13.158333%,100%{opacity:0}}
+@keyframes f13{0%{opacity:0}13.158333%{opacity:1}13.383333%,100%{opacity:0}}
+@keyframes f14{0%{opacity:0}13.383333%{opacity:1}13.608333%,100%{opacity:0}}
+@keyframes f15{0%{opacity:0}13.608333%{opacity:1}13.833333%,100%{opacity:0}}
+@keyframes f16{0%{opacity:0}13.833333%{opacity:1}14.058333%,100%{opacity:0}}
+@keyframes f17{0%{opacity:0}14.058333%{opacity:1}14.283333%,100%{opacity:0}}
+@keyframes f18{0%{opacity:0}14.283333%{opacity:1}14.508333%,100%{opacity:0}}
+@keyframes f19{0%{opacity:0}14.508333%{opacity:1}14.733333%,100%{opacity:0}}
+@keyframes f20{0%{opacity:0}14.733333%{opacity:1}15.183333%,100%{opacity:0}}
+@keyframes f21{0%{opacity:0}15.183333%{opacity:1}15.408333%,100%{opacity:0}}
+@keyframes f22{0%{opacity:0}15.408333%{opacity:1}15.633333%,100%{opacity:0}}
+@keyframes f23{0%{opacity:0}15.633333%{opacity:1}15.858333%,100%{opacity:0}}
+@keyframes f24{0%{opacity:0}15.858333%{opacity:1}16.083333%,100%{opacity:0}}
+@keyframes f26{0%{opacity:0}16.666667%{opacity:1}17.020833%,100%{opacity:0}}
+@keyframes f27{0%{opacity:0}17.020833%{opacity:1}17.375000%,100%{opacity:0}}
+@keyframes f28{0%{opacity:0}17.375000%{opacity:1}17.729167%,100%{opacity:0}}
+@keyframes f29{0%{opacity:0}17.729167%{opacity:1}18.083333%,100%{opacity:0}}
+@keyframes f30{0%{opacity:0}18.083333%{opacity:1}18.437500%,100%{opacity:0}}
+@keyframes f31{0%{opacity:0}18.437500%{opacity:1}18.791667%,100%{opacity:0}}
+@keyframes f32{0%{opacity:0}18.791667%{opacity:1}19.500000%,100%{opacity:0}}
+@keyframes f33{0%{opacity:0}19.500000%{opacity:1}19.854167%,100%{opacity:0}}
+@keyframes f34{0%{opacity:0}19.854167%{opacity:1}20.208333%,100%{opacity:0}}
+@keyframes f35{0%{opacity:0}20.208333%{opacity:1}20.562500%,100%{opacity:0}}
+@keyframes f36{0%{opacity:0}20.562500%{opacity:1}20.916667%,100%{opacity:0}}
+@keyframes f37{0%{opacity:0}20.916667%{opacity:1}21.270833%,100%{opacity:0}}
+@keyframes f38{0%{opacity:0}21.270833%{opacity:1}21.625000%,100%{opacity:0}}
+@keyframes f39{0%{opacity:0}21.625000%{opacity:1}21.979167%,100%{opacity:0}}
+@keyframes f40{0%{opacity:0}21.979167%{opacity:1}29.375000%,100%{opacity:0}}
+@keyframes f41{0%{opacity:0}29.375000%{opacity:1}29.600000%,100%{opacity:0}}
+@keyframes f42{0%{opacity:0}29.600000%{opacity:1}29.825000%,100%{opacity:0}}
+@keyframes f43{0%{opacity:0}29.825000%{opacity:1}30.050000%,100%{opacity:0}}
+@keyframes f44{0%{opacity:0}30.050000%{opacity:1}30.275000%,100%{opacity:0}}
+@keyframes f45{0%{opacity:0}30.275000%{opacity:1}30.500000%,100%{opacity:0}}
+@keyframes f46{0%{opacity:0}30.500000%{opacity:1}30.725000%,100%{opacity:0}}
+@keyframes f47{0%{opacity:0}30.725000%{opacity:1}31.175000%,100%{opacity:0}}
+@keyframes f48{0%{opacity:0}31.175000%{opacity:1}31.400000%,100%{opacity:0}}
+@keyframes f49{0%{opacity:0}31.400000%{opacity:1}31.625000%,100%{opacity:0}}
+@keyframes f50{0%{opacity:0}31.625000%{opacity:1}31.850000%,100%{opacity:0}}
+@keyframes f51{0%{opacity:0}31.850000%{opacity:1}32.075000%,100%{opacity:0}}
+@keyframes f52{0%{opacity:0}32.075000%{opacity:1}32.300000%,100%{opacity:0}}
+@keyframes f53{0%{opacity:0}32.300000%{opacity:1}32.525000%,100%{opacity:0}}
+@keyframes f54{0%{opacity:0}32.525000%{opacity:1}32.750000%,100%{opacity:0}}
+@keyframes f56{0%{opacity:0}33.333333%{opacity:1}33.687500%,100%{opacity:0}}
+@keyframes f57{0%{opacity:0}33.687500%{opacity:1}34.041667%,100%{opacity:0}}
+@keyframes f58{0%{opacity:0}34.041667%{opacity:1}34.395833%,100%{opacity:0}}
+@keyframes f59{0%{opacity:0}34.395833%{opacity:1}35.104167%,100%{opacity:0}}
+@keyframes f60{0%{opacity:0}35.104167%{opacity:1}35.458333%,100%{opacity:0}}
+@keyframes f61{0%{opacity:0}35.458333%{opacity:1}35.812500%,100%{opacity:0}}
+@keyframes f62{0%{opacity:0}35.812500%{opacity:1}36.166667%,100%{opacity:0}}
+@keyframes f63{0%{opacity:0}36.166667%{opacity:1}36.520833%,100%{opacity:0}}
+@keyframes f64{0%{opacity:0}36.520833%{opacity:1}36.875000%,100%{opacity:0}}
+@keyframes f65{0%{opacity:0}36.875000%{opacity:1}37.229167%,100%{opacity:0}}
+@keyframes f66{0%{opacity:0}37.229167%{opacity:1}37.583333%,100%{opacity:0}}
+@keyframes f67{0%{opacity:0}37.583333%{opacity:1}46.716667%,100%{opacity:0}}
+@keyframes f68{0%{opacity:0}46.716667%{opacity:1}46.941667%,100%{opacity:0}}
+@keyframes f69{0%{opacity:0}46.941667%{opacity:1}47.166667%,100%{opacity:0}}
+@keyframes f70{0%{opacity:0}47.166667%{opacity:1}47.391667%,100%{opacity:0}}
+@keyframes f71{0%{opacity:0}47.391667%{opacity:1}47.616667%,100%{opacity:0}}
+@keyframes f72{0%{opacity:0}47.616667%{opacity:1}47.841667%,100%{opacity:0}}
+@keyframes f73{0%{opacity:0}47.841667%{opacity:1}48.066667%,100%{opacity:0}}
+@keyframes f74{0%{opacity:0}48.066667%{opacity:1}48.516667%,100%{opacity:0}}
+@keyframes f75{0%{opacity:0}48.516667%{opacity:1}48.741667%,100%{opacity:0}}
+@keyframes f76{0%{opacity:0}48.741667%{opacity:1}48.966667%,100%{opacity:0}}
+@keyframes f77{0%{opacity:0}48.966667%{opacity:1}49.191667%,100%{opacity:0}}
+@keyframes f78{0%{opacity:0}49.191667%{opacity:1}49.416667%,100%{opacity:0}}
+@keyframes f80{0%{opacity:0}50.000000%{opacity:1}50.354167%,100%{opacity:0}}
+@keyframes f81{0%{opacity:0}50.354167%{opacity:1}50.708333%,100%{opacity:0}}
+@keyframes f82{0%{opacity:0}50.708333%{opacity:1}51.062500%,100%{opacity:0}}
+@keyframes f83{0%{opacity:0}51.062500%{opacity:1}51.416667%,100%{opacity:0}}
+@keyframes f84{0%{opacity:0}51.416667%{opacity:1}51.770833%,100%{opacity:0}}
+@keyframes f85{0%{opacity:0}51.770833%{opacity:1}52.125000%,100%{opacity:0}}
+@keyframes f86{0%{opacity:0}52.125000%{opacity:1}52.479167%,100%{opacity:0}}
+@keyframes f87{0%{opacity:0}52.479167%{opacity:1}52.833333%,100%{opacity:0}}
+@keyframes f88{0%{opacity:0}52.833333%{opacity:1}53.187500%,100%{opacity:0}}
+@keyframes f89{0%{opacity:0}53.187500%{opacity:1}53.895833%,100%{opacity:0}}
+@keyframes f90{0%{opacity:0}53.895833%{opacity:1}54.250000%,100%{opacity:0}}
+@keyframes f91{0%{opacity:0}54.250000%{opacity:1}63.383333%,100%{opacity:0}}
+@keyframes f92{0%{opacity:0}63.383333%{opacity:1}63.833333%,100%{opacity:0}}
+@keyframes f93{0%{opacity:0}63.833333%{opacity:1}64.058333%,100%{opacity:0}}
+@keyframes f94{0%{opacity:0}64.058333%{opacity:1}64.283333%,100%{opacity:0}}
+@keyframes f95{0%{opacity:0}64.283333%{opacity:1}64.508333%,100%{opacity:0}}
+@keyframes f96{0%{opacity:0}64.508333%{opacity:1}64.733333%,100%{opacity:0}}
+@keyframes f97{0%{opacity:0}64.733333%{opacity:1}64.958333%,100%{opacity:0}}
+@keyframes f98{0%{opacity:0}64.958333%{opacity:1}65.183333%,100%{opacity:0}}
+@keyframes f99{0%{opacity:0}65.183333%{opacity:1}65.408333%,100%{opacity:0}}
+@keyframes f100{0%{opacity:0}65.408333%{opacity:1}65.633333%,100%{opacity:0}}
+@keyframes f101{0%{opacity:0}65.633333%{opacity:1}65.858333%,100%{opacity:0}}
+@keyframes f102{0%{opacity:0}65.858333%{opacity:1}66.083333%,100%{opacity:0}}
+@keyframes f104{0%{opacity:0}66.666667%{opacity:1}67.020833%,100%{opacity:0}}
+@keyframes f105{0%{opacity:0}67.020833%{opacity:1}67.729167%,100%{opacity:0}}
+@keyframes f106{0%{opacity:0}67.729167%{opacity:1}68.083333%,100%{opacity:0}}
+@keyframes f107{0%{opacity:0}68.083333%{opacity:1}68.437500%,100%{opacity:0}}
+@keyframes f108{0%{opacity:0}68.437500%{opacity:1}68.791667%,100%{opacity:0}}
+@keyframes f109{0%{opacity:0}68.791667%{opacity:1}69.145833%,100%{opacity:0}}
+@keyframes f110{0%{opacity:0}69.145833%{opacity:1}69.500000%,100%{opacity:0}}
+@keyframes f111{0%{opacity:0}69.500000%{opacity:1}80.950000%,100%{opacity:0}}
+@keyframes f112{0%{opacity:0}80.950000%{opacity:1}81.175000%,100%{opacity:0}}
+@keyframes f113{0%{opacity:0}81.175000%{opacity:1}81.400000%,100%{opacity:0}}
+@keyframes f114{0%{opacity:0}81.400000%{opacity:1}81.625000%,100%{opacity:0}}
+@keyframes f115{0%{opacity:0}81.625000%{opacity:1}81.850000%,100%{opacity:0}}
+@keyframes f116{0%{opacity:0}81.850000%{opacity:1}82.300000%,100%{opacity:0}}
+@keyframes f117{0%{opacity:0}82.300000%{opacity:1}82.525000%,100%{opacity:0}}
+@keyframes f118{0%{opacity:0}82.525000%{opacity:1}82.750000%,100%{opacity:0}}
+@keyframes f120{0%{opacity:0}83.333333%{opacity:1}83.687500%,100%{opacity:0}}
+@keyframes f121{0%{opacity:0}83.687500%{opacity:1}84.395833%,100%{opacity:0}}
+@keyframes f122{0%{opacity:0}84.395833%{opacity:1}84.750000%,100%{opacity:0}}
+@keyframes f123{0%{opacity:0}84.750000%{opacity:1}85.104167%,100%{opacity:0}}
+@keyframes f124{0%{opacity:0}85.104167%{opacity:1}85.458333%,100%{opacity:0}}
+@keyframes f125{0%{opacity:0}85.458333%{opacity:1}85.812500%,100%{opacity:0}}
+@keyframes f126{0%{opacity:0}85.812500%{opacity:1}86.166667%,100%{opacity:0}}
+@keyframes f127{0%{opacity:0}86.166667%{opacity:1}86.520833%,100%{opacity:0}}
+@keyframes f128{0%{opacity:0}86.520833%{opacity:1}86.875000%,100%{opacity:0}}
+@keyframes f129{0%{opacity:0}86.875000%{opacity:1}87.229167%,100%{opacity:0}}
+@keyframes f130{0%{opacity:0}87.229167%{opacity:1}87.583333%,100%{opacity:0}}
+@keyframes f131{0%{opacity:0}87.583333%{opacity:1}87.937500%,100%{opacity:0}}
+@keyframes f132{0%{opacity:0}87.937500%{opacity:1}96.491667%,100%{opacity:0}}
+@keyframes f133{0%{opacity:0}96.491667%{opacity:1}96.716667%,100%{opacity:0}}
+@keyframes f134{0%{opacity:0}96.716667%{opacity:1}96.941667%,100%{opacity:0}}
+@keyframes f135{0%{opacity:0}96.941667%{opacity:1}97.166667%,100%{opacity:0}}
+@keyframes f136{0%{opacity:0}97.166667%{opacity:1}97.391667%,100%{opacity:0}}
+@keyframes f137{0%{opacity:0}97.391667%{opacity:1}97.616667%,100%{opacity:0}}
+@keyframes f138{0%{opacity:0}97.616667%{opacity:1}97.841667%,100%{opacity:0}}
+@keyframes f139{0%{opacity:0}97.841667%{opacity:1}98.066667%,100%{opacity:0}}
+@keyframes f140{0%{opacity:0}98.066667%{opacity:1}98.291667%,100%{opacity:0}}
+@keyframes f141{0%{opacity:0}98.291667%{opacity:1}98.516667%,100%{opacity:0}}
+@keyframes f142{0%{opacity:0}98.516667%{opacity:1}98.966667%,100%{opacity:0}}
+@keyframes f143{0%{opacity:0}98.966667%{opacity:1}99.191667%,100%{opacity:0}}
+@keyframes f144{0%{opacity:0}99.191667%{opacity:1}99.416667%,100%{opacity:0}}
+
+@media (prefers-reduced-motion:reduce){text,circle{animation:none!important}}
+</style>
+<clipPath id="frame"><rect width="1000" height="265" rx="20"/></clipPath>
+<radialGradient id="bg" r="66%"><stop stop-color="#2d1955"/><stop offset=".66" stop-color="#13102c"/><stop offset="1" stop-color="#080818"/></radialGradient>
+<radialGradient id="halo"><stop stop-color="#927fff" stop-opacity=".75"/><stop offset="1" stop-color="#7857fa" stop-opacity="0"/></radialGradient>
+<linearGradient id="mesh" gradientUnits="userSpaceOnUse" x1="0" x2="315"><stop stop-color="#5ee6f1"/><stop offset=".58" stop-color="#ab75fa"/><stop offset="1" stop-color="#9368f1" stop-opacity="0"/></linearGradient>
+<linearGradient id="letters"><stop stop-color="#ceabff"/><stop offset=".48" stop-color="#a5bcff"/><stop offset="1" stop-color="#64ffef"/></linearGradient>
+<filter id="light" x="-40%" y="-100%" width="180%" height="300%"><feGaussianBlur stdDeviation="4" result="glow"/><feMerge><feMergeNode in="glow"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<g id="edge"><g stroke="url(#mesh)" stroke-width="1.2"><path d="M3 158L0 64" opacity="0.63"/><path d="M18 238L3 158" opacity="0.61"/><path d="M46 105L0 64" opacity="0.56"/><path d="M46 105L3 158" opacity="0.56"/><path d="M58 21L0 64" opacity="0.54"/><path d="M58 21L46 105" opacity="0.54"/><path d="M68 192L3 158" opacity="0.52"/><path d="M68 192L18 238" opacity="0.52"/><path d="M68 192L46 105" opacity="0.52"/><path d="M100 67L0 64" opacity="0.46"/><path d="M100 67L46 105" opacity="0.46"/><path d="M100 67L58 21" opacity="0.46"/><path d="M112 141L3 158" opacity="0.44"/><path d="M112 141L46 105" opacity="0.44"/><path d="M112 141L68 192" opacity="0.44"/><path d="M112 141L100 67" opacity="0.44"/><path d="M120 246L18 238" opacity="0.43"/><path d="M120 246L68 192" opacity="0.43"/><path d="M120 246L112 141" opacity="0.43"/><path d="M145 183L68 192" opacity="0.38"/><path d="M145 183L112 141" opacity="0.38"/><path d="M145 183L120 246" opacity="0.38"/><path d="M160 22L58 21" opacity="0.36"/><path d="M160 22L100 67" opacity="0.36"/><path d="M172 98L100 67" opacity="0.33"/><path d="M172 98L112 141" opacity="0.33"/><path d="M172 98L145 183" opacity="0.33"/><path d="M172 98L160 22" opacity="0.33"/><path d="M191 224L120 246" opacity="0.30"/><path d="M191 224L145 183" opacity="0.30"/><path d="M199 147L112 141" opacity="0.29"/><path d="M199 147L145 183" opacity="0.29"/><path d="M199 147L172 98" opacity="0.29"/><path d="M199 147L191 224" opacity="0.29"/><path d="M215 54L160 22" opacity="0.26"/><path d="M215 54L172 98" opacity="0.26"/><path d="M215 54L199 147" opacity="0.26"/><path d="M243 188L145 183" opacity="0.21"/><path d="M243 188L191 224" opacity="0.21"/><path d="M243 188L199 147" opacity="0.21"/><path d="M252 105L172 98" opacity="0.19"/><path d="M252 105L199 147" opacity="0.19"/><path d="M252 105L215 54" opacity="0.19"/><path d="M252 105L243 188" opacity="0.19"/><path d="M273 22L215 54" opacity="0.15"/><path d="M273 22L252 105" opacity="0.15"/><path d="M287 235L191 224" opacity="0.13"/><path d="M287 235L243 188" opacity="0.13"/><path d="M308 155L199 147" opacity="0.09"/><path d="M308 155L243 188" opacity="0.09"/><path d="M308 155L252 105" opacity="0.09"/><path d="M308 155L287 235" opacity="0.09"/><path d="M320 79L215 54" opacity="0.07"/><path d="M320 79L252 105" opacity="0.07"/><path d="M320 79L273 22" opacity="0.07"/><path d="M320 79L308 155" opacity="0.07"/></g><g opacity="1"><circle cx="0" cy="64" r="19" fill="url(#halo)"/><circle cx="0" cy="64" r="3.8" fill="#79f7f0"/></g><g opacity="0.9925"><circle cx="3" cy="158" r="13" fill="url(#halo)"/><circle cx="3" cy="158" r="2.6" fill="#b597ff"/></g><g opacity="0.955"><circle cx="18" cy="238" r="13" fill="url(#halo)"/><circle cx="18" cy="238" r="2.6" fill="#b597ff"/></g><g opacity="0.885"><circle cx="46" cy="105" r="19" fill="url(#halo)"/><circle cx="46" cy="105" r="3.8" fill="#79f7f0"/></g><g opacity="0.855"><circle cx="58" cy="21" r="13" fill="url(#halo)"/><circle cx="58" cy="21" r="2.6" fill="#b597ff"/></g><g opacity="0.83"><circle cx="68" cy="192" r="13" fill="url(#halo)"/><circle cx="68" cy="192" r="2.6" fill="#b597ff"/></g><g opacity="0.75"><circle cx="100" cy="67" r="19" fill="url(#halo)"/><circle cx="100" cy="67" r="3.8" fill="#79f7f0"/></g><g opacity="0.72"><circle cx="112" cy="141" r="13" fill="url(#halo)"/><circle cx="112" cy="141" r="2.6" fill="#b597ff"/></g><g opacity="0.7"><circle cx="120" cy="246" r="13" fill="url(#halo)"/><circle cx="120" cy="246" r="2.6" fill="#b597ff"/></g><g opacity="0.6375"><circle cx="145" cy="183" r="19" fill="url(#halo)"/><circle cx="145" cy="183" r="3.8" fill="#79f7f0"/></g><g opacity="0.6"><circle cx="160" cy="22" r="13" fill="url(#halo)"/><circle cx="160" cy="22" r="2.6" fill="#b597ff"/></g><g opacity="0.5700000000000001"><circle cx="172" cy="98" r="13" fill="url(#halo)"/><circle cx="172" cy="98" r="2.6" fill="#b597ff"/></g><g opacity="0.5225"><circle cx="191" cy="224" r="19" fill="url(#halo)"/><circle cx="191" cy="224" r="3.8" fill="#79f7f0"/></g><g opacity="0.5025"><circle cx="199" cy="147" r="13" fill="url(#halo)"/><circle cx="199" cy="147" r="2.6" fill="#b597ff"/></g><g opacity="0.4625"><circle cx="215" cy="54" r="13" fill="url(#halo)"/><circle cx="215" cy="54" r="2.6" fill="#b597ff"/></g><g opacity="0.39249999999999996"><circle cx="243" cy="188" r="19" fill="url(#halo)"/><circle cx="243" cy="188" r="3.8" fill="#79f7f0"/></g><g opacity="0.37"><circle cx="252" cy="105" r="13" fill="url(#halo)"/><circle cx="252" cy="105" r="2.6" fill="#b597ff"/></g><g opacity="0.3175"><circle cx="273" cy="22" r="13" fill="url(#halo)"/><circle cx="273" cy="22" r="2.6" fill="#b597ff"/></g><g opacity="0.2825"><circle cx="287" cy="235" r="19" fill="url(#halo)"/><circle cx="287" cy="235" r="3.8" fill="#79f7f0"/></g><g opacity="0.22999999999999998"><circle cx="308" cy="155" r="13" fill="url(#halo)"/><circle cx="308" cy="155" r="2.6" fill="#b597ff"/></g><g opacity="0.19999999999999996"><circle cx="320" cy="79" r="13" fill="url(#halo)"/><circle cx="320" cy="79" r="2.6" fill="#b597ff"/></g><circle cx="0" cy="31" r="0.53" fill="#dfd5ff" opacity=".62" style="animation:drift 5s ease-in-out -0s infinite alternate"/><circle cx="107" cy="102" r="1.06" fill="#dfd5ff" opacity=".62" style="animation:drift 6s ease-in-out -1s infinite alternate"/><circle cx="214" cy="173" r="1.59" fill="#dfd5ff" opacity=".62" style="animation:drift 7s ease-in-out -2s infinite alternate"/><circle cx="4" cy="244" r="0.53" fill="#dfd5ff" opacity=".62" style="animation:drift 8s ease-in-out -3s infinite alternate"/><circle cx="111" cy="52" r="1.06" fill="#dfd5ff" opacity=".62" style="animation:drift 9s ease-in-out -4s infinite alternate"/><circle cx="218" cy="123" r="1.59" fill="#dfd5ff" opacity=".62" style="animation:drift 5s ease-in-out -5s infinite alternate"/><circle cx="8" cy="194" r="0.53" fill="#dfd5ff" opacity=".62" style="animation:drift 6s ease-in-out -6s infinite alternate"/><circle cx="115" cy="2" r="1.06" fill="#dfd5ff" opacity=".62" style="animation:drift 7s ease-in-out -7s infinite alternate"/><circle cx="222" cy="73" r="1.59" fill="#dfd5ff" opacity=".62" style="animation:drift 8s ease-in-out -8s infinite alternate"/><circle cx="12" cy="144" r="0.53" fill="#dfd5ff" opacity=".62" style="animation:drift 9s ease-in-out -9s infinite alternate"/><circle cx="119" cy="215" r="1.06" fill="#dfd5ff" opacity=".62" style="animation:drift 5s ease-in-out -10s infinite alternate"/><circle cx="226" cy="23" r="1.59" fill="#dfd5ff" opacity=".62" style="animation:drift 6s ease-in-out -11s infinite alternate"/><circle cx="16" cy="94" r="0.53" fill="#dfd5ff" opacity=".62" style="animation:drift 7s ease-in-out -12s infinite alternate"/><circle cx="123" cy="165" r="1.06" fill="#dfd5ff" opacity=".62" style="animation:drift 8s ease-in-out -13s infinite alternate"/><circle cx="230" cy="236" r="1.59" fill="#dfd5ff" opacity=".62" style="animation:drift 9s ease-in-out -14s infinite alternate"/><circle cx="20" cy="44" r="0.53" fill="#dfd5ff" opacity=".62" style="animation:drift 5s ease-in-out -15s infinite alternate"/><circle cx="127" cy="115" r="1.06" fill="#dfd5ff" opacity=".62" style="animation:drift 6s ease-in-out -16s infinite alternate"/><circle cx="234" cy="186" r="1.59" fill="#dfd5ff" opacity=".62" style="animation:drift 7s ease-in-out -17s infinite alternate"/><circle cx="24" cy="257" r="0.53" fill="#dfd5ff" opacity=".62" style="animation:drift 8s ease-in-out -18s infinite alternate"/><circle cx="131" cy="65" r="1.06" fill="#dfd5ff" opacity=".62" style="animation:drift 9s ease-in-out -19s infinite alternate"/><circle cx="238" cy="136" r="1.59" fill="#dfd5ff" opacity=".62" style="animation:drift 5s ease-in-out -20s infinite alternate"/><circle cx="28" cy="207" r="0.53" fill="#dfd5ff" opacity=".62" style="animation:drift 6s ease-in-out -21s infinite alternate"/><circle cx="135" cy="15" r="1.06" fill="#dfd5ff" opacity=".62" style="animation:drift 7s ease-in-out -22s infinite alternate"/><circle cx="242" cy="86" r="1.59" fill="#dfd5ff" opacity=".62" style="animation:drift 8s ease-in-out -23s infinite alternate"/><circle cx="32" cy="157" r="0.53" fill="#dfd5ff" opacity=".62" style="animation:drift 9s ease-in-out -24s infinite alternate"/><circle cx="139" cy="228" r="1.06" fill="#dfd5ff" opacity=".62" style="animation:drift 5s ease-in-out -25s infinite alternate"/><circle cx="246" cy="36" r="1.59" fill="#dfd5ff" opacity=".62" style="animation:drift 6s ease-in-out -26s infinite alternate"/><circle cx="36" cy="107" r="0.53" fill="#dfd5ff" opacity=".62" style="animation:drift 7s ease-in-out -27s infinite alternate"/><circle cx="143" cy="178" r="1.06" fill="#dfd5ff" opacity=".62" style="animation:drift 8s ease-in-out -28s infinite alternate"/><circle cx="250" cy="249" r="1.59" fill="#dfd5ff" opacity=".62" style="animation:drift 9s ease-in-out -29s infinite alternate"/><circle cx="40" cy="57" r="0.53" fill="#dfd5ff" opacity=".62" style="animation:drift 5s ease-in-out -30s infinite alternate"/><circle cx="147" cy="128" r="1.06" fill="#dfd5ff" opacity=".62" style="animation:drift 6s ease-in-out -31s infinite alternate"/><circle cx="254" cy="199" r="1.59" fill="#dfd5ff" opacity=".62" style="animation:drift 7s ease-in-out -32s infinite alternate"/><circle cx="44" cy="7" r="0.53" fill="#dfd5ff" opacity=".62" style="animation:drift 8s ease-in-out -33s infinite alternate"/><circle cx="151" cy="78" r="1.06" fill="#dfd5ff" opacity=".62" style="animation:drift 9s ease-in-out -34s infinite alternate"/><circle cx="258" cy="149" r="1.59" fill="#dfd5ff" opacity=".62" style="animation:drift 5s ease-in-out -35s infinite alternate"/><circle cx="48" cy="220" r="0.53" fill="#dfd5ff" opacity=".62" style="animation:drift 6s ease-in-out -36s infinite alternate"/><circle cx="155" cy="28" r="1.06" fill="#dfd5ff" opacity=".62" style="animation:drift 7s ease-in-out -37s infinite alternate"/><circle cx="262" cy="99" r="1.59" fill="#dfd5ff" opacity=".62" style="animation:drift 8s ease-in-out -38s infinite alternate"/><circle cx="52" cy="170" r="0.53" fill="#dfd5ff" opacity=".62" style="animation:drift 9s ease-in-out -39s infinite alternate"/><circle cx="159" cy="241" r="1.06" fill="#dfd5ff" opacity=".62" style="animation:drift 5s ease-in-out -40s infinite alternate"/><circle cx="266" cy="49" r="1.59" fill="#dfd5ff" opacity=".62" style="animation:drift 6s ease-in-out -41s infinite alternate"/></g>
+</defs>
+<g clip-path="url(#frame)"><rect width="1000" height="265" fill="url(#bg)"/>
+<use xlink:href="#edge"/><use xlink:href="#edge" transform="translate(1000 0) scale(-1 1)"/>
+<g font-family="Arial, Liberation Sans, sans-serif" text-anchor="middle" font-weight="bold">
+<text x="500" y="129" font-size="66" letter-spacing="-2" fill="white">Arun Bhandari</text>
+<g font-size="31" fill="url(#letters)" filter="url(#light)"><text x="500" y="184" opacity="0" style="animation:f0 24s steps(1,end) infinite">D</text>
+<text x="500" y="184" opacity="0" style="animation:f1 24s steps(1,end) infinite">Da</text>
+<text x="500" y="184" opacity="0" style="animation:f2 24s steps(1,end) infinite">Dat</text>
+<text x="500" y="184" opacity="0" style="animation:f3 24s steps(1,end) infinite">Data</text>
+<text x="500" y="184" opacity="0" style="animation:f4 24s steps(1,end) infinite">Data A</text>
+<text x="500" y="184" opacity="0" style="animation:f5 24s steps(1,end) infinite">Data An</text>
+<text x="500" y="184" opacity="0" style="animation:f6 24s steps(1,end) infinite">Data Ana</text>
+<text x="500" y="184" opacity="0" style="animation:f7 24s steps(1,end) infinite">Data Anal</text>
+<text x="500" y="184" opacity="0" style="animation:f8 24s steps(1,end) infinite">Data Analy</text>
+<text x="500" y="184" opacity="0" style="animation:f9 24s steps(1,end) infinite">Data Analyt</text>
+<text x="500" y="184" opacity="0" style="animation:f10 24s steps(1,end) infinite">Data Analyti</text>
+<text x="500" y="184" opacity="0" style="animation:f11 24s steps(1,end) infinite">Data Analytic</text>
+<text x="500" y="184" opacity="1" style="animation:f12 24s steps(1,end) infinite">Data Analytics</text>
+<text x="500" y="184" opacity="0" style="animation:f13 24s steps(1,end) infinite">Data Analytic</text>
+<text x="500" y="184" opacity="0" style="animation:f14 24s steps(1,end) infinite">Data Analyti</text>
+<text x="500" y="184" opacity="0" style="animation:f15 24s steps(1,end) infinite">Data Analyt</text>
+<text x="500" y="184" opacity="0" style="animation:f16 24s steps(1,end) infinite">Data Analy</text>
+<text x="500" y="184" opacity="0" style="animation:f17 24s steps(1,end) infinite">Data Anal</text>
+<text x="500" y="184" opacity="0" style="animation:f18 24s steps(1,end) infinite">Data Ana</text>
+<text x="500" y="184" opacity="0" style="animation:f19 24s steps(1,end) infinite">Data An</text>
+<text x="500" y="184" opacity="0" style="animation:f20 24s steps(1,end) infinite">Data A</text>
+<text x="500" y="184" opacity="0" style="animation:f21 24s steps(1,end) infinite">Data</text>
+<text x="500" y="184" opacity="0" style="animation:f22 24s steps(1,end) infinite">Dat</text>
+<text x="500" y="184" opacity="0" style="animation:f23 24s steps(1,end) infinite">Da</text>
+<text x="500" y="184" opacity="0" style="animation:f24 24s steps(1,end) infinite">D</text>
+<text x="500" y="184" opacity="0" style="animation:f26 24s steps(1,end) infinite">M</text>
+<text x="500" y="184" opacity="0" style="animation:f27 24s steps(1,end) infinite">Ma</text>
+<text x="500" y="184" opacity="0" style="animation:f28 24s steps(1,end) infinite">Mac</text>
+<text x="500" y="184" opacity="0" style="animation:f29 24s steps(1,end) infinite">Mach</text>
+<text x="500" y="184" opacity="0" style="animation:f30 24s steps(1,end) infinite">Machi</text>
+<text x="500" y="184" opacity="0" style="animation:f31 24s steps(1,end) infinite">Machin</text>
+<text x="500" y="184" opacity="0" style="animation:f32 24s steps(1,end) infinite">Machine</text>
+<text x="500" y="184" opacity="0" style="animation:f33 24s steps(1,end) infinite">Machine L</text>
+<text x="500" y="184" opacity="0" style="animation:f34 24s steps(1,end) infinite">Machine Le</text>
+<text x="500" y="184" opacity="0" style="animation:f35 24s steps(1,end) infinite">Machine Lea</text>
+<text x="500" y="184" opacity="0" style="animation:f36 24s steps(1,end) infinite">Machine Lear</text>
+<text x="500" y="184" opacity="0" style="animation:f37 24s steps(1,end) infinite">Machine Learn</text>
+<text x="500" y="184" opacity="0" style="animation:f38 24s steps(1,end) infinite">Machine Learni</text>
+<text x="500" y="184" opacity="0" style="animation:f39 24s steps(1,end) infinite">Machine Learnin</text>
+<text x="500" y="184" opacity="0" style="animation:f40 24s steps(1,end) infinite">Machine Learning</text>
+<text x="500" y="184" opacity="0" style="animation:f41 24s steps(1,end) infinite">Machine Learnin</text>
+<text x="500" y="184" opacity="0" style="animation:f42 24s steps(1,end) infinite">Machine Learni</text>
+<text x="500" y="184" opacity="0" style="animation:f43 24s steps(1,end) infinite">Machine Learn</text>
+<text x="500" y="184" opacity="0" style="animation:f44 24s steps(1,end) infinite">Machine Lear</text>
+<text x="500" y="184" opacity="0" style="animation:f45 24s steps(1,end) infinite">Machine Lea</text>
+<text x="500" y="184" opacity="0" style="animation:f46 24s steps(1,end) infinite">Machine Le</text>
+<text x="500" y="184" opacity="0" style="animation:f47 24s steps(1,end) infinite">Machine L</text>
+<text x="500" y="184" opacity="0" style="animation:f48 24s steps(1,end) infinite">Machine</text>
+<text x="500" y="184" opacity="0" style="animation:f49 24s steps(1,end) infinite">Machin</text>
+<text x="500" y="184" opacity="0" style="animation:f50 24s steps(1,end) infinite">Machi</text>
+<text x="500" y="184" opacity="0" style="animation:f51 24s steps(1,end) infinite">Mach</text>
+<text x="500" y="184" opacity="0" style="animation:f52 24s steps(1,end) infinite">Mac</text>
+<text x="500" y="184" opacity="0" style="animation:f53 24s steps(1,end) infinite">Ma</text>
+<text x="500" y="184" opacity="0" style="animation:f54 24s steps(1,end) infinite">M</text>
+<text x="500" y="184" opacity="0" style="animation:f56 24s steps(1,end) infinite">D</text>
+<text x="500" y="184" opacity="0" style="animation:f57 24s steps(1,end) infinite">De</text>
+<text x="500" y="184" opacity="0" style="animation:f58 24s steps(1,end) infinite">Dee</text>
+<text x="500" y="184" opacity="0" style="animation:f59 24s steps(1,end) infinite">Deep</text>
+<text x="500" y="184" opacity="0" style="animation:f60 24s steps(1,end) infinite">Deep L</text>
+<text x="500" y="184" opacity="0" style="animation:f61 24s steps(1,end) infinite">Deep Le</text>
+<text x="500" y="184" opacity="0" style="animation:f62 24s steps(1,end) infinite">Deep Lea</text>
+<text x="500" y="184" opacity="0" style="animation:f63 24s steps(1,end) infinite">Deep Lear</text>
+<text x="500" y="184" opacity="0" style="animation:f64 24s steps(1,end) infinite">Deep Learn</text>
+<text x="500" y="184" opacity="0" style="animation:f65 24s steps(1,end) infinite">Deep Learni</text>
+<text x="500" y="184" opacity="0" style="animation:f66 24s steps(1,end) infinite">Deep Learnin</text>
+<text x="500" y="184" opacity="0" style="animation:f67 24s steps(1,end) infinite">Deep Learning</text>
+<text x="500" y="184" opacity="0" style="animation:f68 24s steps(1,end) infinite">Deep Learnin</text>
+<text x="500" y="184" opacity="0" style="animation:f69 24s steps(1,end) infinite">Deep Learni</text>
+<text x="500" y="184" opacity="0" style="animation:f70 24s steps(1,end) infinite">Deep Learn</text>
+<text x="500" y="184" opacity="0" style="animation:f71 24s steps(1,end) infinite">Deep Lear</text>
+<text x="500" y="184" opacity="0" style="animation:f72 24s steps(1,end) infinite">Deep Lea</text>
+<text x="500" y="184" opacity="0" style="animation:f73 24s steps(1,end) infinite">Deep Le</text>
+<text x="500" y="184" opacity="0" style="animation:f74 24s steps(1,end) infinite">Deep L</text>
+<text x="500" y="184" opacity="0" style="animation:f75 24s steps(1,end) infinite">Deep</text>
+<text x="500" y="184" opacity="0" style="animation:f76 24s steps(1,end) infinite">Dee</text>
+<text x="500" y="184" opacity="0" style="animation:f77 24s steps(1,end) infinite">De</text>
+<text x="500" y="184" opacity="0" style="animation:f78 24s steps(1,end) infinite">D</text>
+<text x="500" y="184" opacity="0" style="animation:f80 24s steps(1,end) infinite">G</text>
+<text x="500" y="184" opacity="0" style="animation:f81 24s steps(1,end) infinite">Ge</text>
+<text x="500" y="184" opacity="0" style="animation:f82 24s steps(1,end) infinite">Gen</text>
+<text x="500" y="184" opacity="0" style="animation:f83 24s steps(1,end) infinite">Gene</text>
+<text x="500" y="184" opacity="0" style="animation:f84 24s steps(1,end) infinite">Gener</text>
+<text x="500" y="184" opacity="0" style="animation:f85 24s steps(1,end) infinite">Genera</text>
+<text x="500" y="184" opacity="0" style="animation:f86 24s steps(1,end) infinite">Generat</text>
+<text x="500" y="184" opacity="0" style="animation:f87 24s steps(1,end) infinite">Generati</text>
+<text x="500" y="184" opacity="0" style="animation:f88 24s steps(1,end) infinite">Generativ</text>
+<text x="500" y="184" opacity="0" style="animation:f89 24s steps(1,end) infinite">Generative</text>
+<text x="500" y="184" opacity="0" style="animation:f90 24s steps(1,end) infinite">Generative A</text>
+<text x="500" y="184" opacity="0" style="animation:f91 24s steps(1,end) infinite">Generative AI</text>
+<text x="500" y="184" opacity="0" style="animation:f92 24s steps(1,end) infinite">Generative A</text>
+<text x="500" y="184" opacity="0" style="animation:f93 24s steps(1,end) infinite">Generative</text>
+<text x="500" y="184" opacity="0" style="animation:f94 24s steps(1,end) infinite">Generativ</text>
+<text x="500" y="184" opacity="0" style="animation:f95 24s steps(1,end) infinite">Generati</text>
+<text x="500" y="184" opacity="0" style="animation:f96 24s steps(1,end) infinite">Generat</text>
+<text x="500" y="184" opacity="0" style="animation:f97 24s steps(1,end) infinite">Genera</text>
+<text x="500" y="184" opacity="0" style="animation:f98 24s steps(1,end) infinite">Gener</text>
+<text x="500" y="184" opacity="0" style="animation:f99 24s steps(1,end) infinite">Gene</text>
+<text x="500" y="184" opacity="0" style="animation:f100 24s steps(1,end) infinite">Gen</text>
+<text x="500" y="184" opacity="0" style="animation:f101 24s steps(1,end) infinite">Ge</text>
+<text x="500" y="184" opacity="0" style="animation:f102 24s steps(1,end) infinite">G</text>
+<text x="500" y="184" opacity="0" style="animation:f104 24s steps(1,end) infinite">A</text>
+<text x="500" y="184" opacity="0" style="animation:f105 24s steps(1,end) infinite">AI</text>
+<text x="500" y="184" opacity="0" style="animation:f106 24s steps(1,end) infinite">AI A</text>
+<text x="500" y="184" opacity="0" style="animation:f107 24s steps(1,end) infinite">AI Ag</text>
+<text x="500" y="184" opacity="0" style="animation:f108 24s steps(1,end) infinite">AI Age</text>
+<text x="500" y="184" opacity="0" style="animation:f109 24s steps(1,end) infinite">AI Agen</text>
+<text x="500" y="184" opacity="0" style="animation:f110 24s steps(1,end) infinite">AI Agent</text>
+<text x="500" y="184" opacity="0" style="animation:f111 24s steps(1,end) infinite">AI Agents</text>
+<text x="500" y="184" opacity="0" style="animation:f112 24s steps(1,end) infinite">AI Agent</text>
+<text x="500" y="184" opacity="0" style="animation:f113 24s steps(1,end) infinite">AI Agen</text>
+<text x="500" y="184" opacity="0" style="animation:f114 24s steps(1,end) infinite">AI Age</text>
+<text x="500" y="184" opacity="0" style="animation:f115 24s steps(1,end) infinite">AI Ag</text>
+<text x="500" y="184" opacity="0" style="animation:f116 24s steps(1,end) infinite">AI A</text>
+<text x="500" y="184" opacity="0" style="animation:f117 24s steps(1,end) infinite">AI</text>
+<text x="500" y="184" opacity="0" style="animation:f118 24s steps(1,end) infinite">A</text>
+<text x="500" y="184" opacity="0" style="animation:f120 24s steps(1,end) infinite">A</text>
+<text x="500" y="184" opacity="0" style="animation:f121 24s steps(1,end) infinite">AI</text>
+<text x="500" y="184" opacity="0" style="animation:f122 24s steps(1,end) infinite">AI E</text>
+<text x="500" y="184" opacity="0" style="animation:f123 24s steps(1,end) infinite">AI En</text>
+<text x="500" y="184" opacity="0" style="animation:f124 24s steps(1,end) infinite">AI Eng</text>
+<text x="500" y="184" opacity="0" style="animation:f125 24s steps(1,end) infinite">AI Engi</text>
+<text x="500" y="184" opacity="0" style="animation:f126 24s steps(1,end) infinite">AI Engin</text>
+<text x="500" y="184" opacity="0" style="animation:f127 24s steps(1,end) infinite">AI Engine</text>
+<text x="500" y="184" opacity="0" style="animation:f128 24s steps(1,end) infinite">AI Enginee</text>
+<text x="500" y="184" opacity="0" style="animation:f129 24s steps(1,end) infinite">AI Engineer</text>
+<text x="500" y="184" opacity="0" style="animation:f130 24s steps(1,end) infinite">AI Engineeri</text>
+<text x="500" y="184" opacity="0" style="animation:f131 24s steps(1,end) infinite">AI Engineerin</text>
+<text x="500" y="184" opacity="0" style="animation:f132 24s steps(1,end) infinite">AI Engineering</text>
+<text x="500" y="184" opacity="0" style="animation:f133 24s steps(1,end) infinite">AI Engineerin</text>
+<text x="500" y="184" opacity="0" style="animation:f134 24s steps(1,end) infinite">AI Engineeri</text>
+<text x="500" y="184" opacity="0" style="animation:f135 24s steps(1,end) infinite">AI Engineer</text>
+<text x="500" y="184" opacity="0" style="animation:f136 24s steps(1,end) infinite">AI Enginee</text>
+<text x="500" y="184" opacity="0" style="animation:f137 24s steps(1,end) infinite">AI Engine</text>
+<text x="500" y="184" opacity="0" style="animation:f138 24s steps(1,end) infinite">AI Engin</text>
+<text x="500" y="184" opacity="0" style="animation:f139 24s steps(1,end) infinite">AI Engi</text>
+<text x="500" y="184" opacity="0" style="animation:f140 24s steps(1,end) infinite">AI Eng</text>
+<text x="500" y="184" opacity="0" style="animation:f141 24s steps(1,end) infinite">AI En</text>
+<text x="500" y="184" opacity="0" style="animation:f142 24s steps(1,end) infinite">AI E</text>
+<text x="500" y="184" opacity="0" style="animation:f143 24s steps(1,end) infinite">AI</text>
+<text x="500" y="184" opacity="0" style="animation:f144 24s steps(1,end) infinite">A</text>
+</g></g></g></svg>
