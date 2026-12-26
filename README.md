@@ -1,4 +1,4 @@
-<img width="100%" alt="Arun Bhandari — Machine learning and AI" src="./banner.svg">
+<img width="100%" src="./banner.gif" alt="Arun Bhandari">
 
 ## 👋 About me
 
