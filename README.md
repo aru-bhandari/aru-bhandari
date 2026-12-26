@@ -17,7 +17,7 @@ I’m Arun. I can help you clean messy data, spot trends, and build dashboards t
 ### 🧠 Machine Learning Frameworks
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-B94D00?style=for-the-badge&logo=tensorflow&logoColor=white)
+<!-- ![TensorFlow](https://img.shields.io/badge/TensorFlow-B94D00?style=for-the-badge&logo=tensorflow&logoColor=white) -->
 <!-- ![PyTorch](https://img.shields.io/badge/PyTorch-C33D26?style=for-the-badge&logo=pytorch&logoColor=white) -->
 ![Pandas](https://img.shields.io/badge/Pandas-301858?style=for-the-badge&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-106886?style=for-the-badge&logo=numpy&logoColor=white)
@@ -39,7 +39,7 @@ I’m Arun. I can help you clean messy data, spot trends, and build dashboards t
 <!-- ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white) -->
 
 <!-- ### ☁️ Cloud & Data Tools -->
-<!-- ### Data Tools -->
+### Data Tools
 <!-- ![AWS](https://img.shields.io/badge/AWS-253751?style=for-the-badge) -->
 <!-- ![BigQuery](https://img.shields.io/badge/BigQuery-2B60C0?style=for-the-badge&logo=googlebigquery&logoColor=white) -->
 <!-- ![Tableau](https://img.shields.io/badge/Tableau-235380?style=for-the-badge&logo=tableau&logoColor=white) -->
